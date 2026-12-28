@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CodeNinjas — Sensei Camp Picker</title>
     <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" type="image/x-icon" href="ninja.png" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   </head>
   <body>
     <!-- ── LOGIN SCREEN ── -->
@@ -43,8 +43,12 @@
             Sign In
           </button>
         </form>
-        <button type="button" class="btn btn-outline" onclick="startDemo()"
-          style="width: 100%; justify-content: center; margin-top: 12px">
+        <button
+          type="button"
+          class="btn btn-outline"
+          onclick="startDemo()"
+          style="width: 100%; justify-content: center; margin-top: 12px"
+        >
           Try the demo
         </button>
       </div>
@@ -84,31 +88,6 @@
         </div>
       </header>
 
-      <!-- Top nav -->
-      <nav class="top-nav">
-        <button
-          class="nav-btn active"
-          data-page="scheduler"
-          onclick="switchPage('scheduler')"
-        >
-          Scheduler
-        </button>
-        <button
-          class="nav-btn"
-          data-page="schedule-rh"
-          onclick="switchPage('schedule-rh')"
-        >
-          Richmond Hill Schedule
-        </button>
-        <button
-          class="nav-btn"
-          data-page="schedule-em"
-          onclick="switchPage('schedule-em')"
-        >
-          Elgin Mills Schedule
-        </button>
-      </nav>
-
       <!-- ── PAGE: Scheduler ── -->
       <div class="page active" data-page="scheduler">
         <div class="legend-bar">
@@ -128,44 +107,6 @@
         </div>
 
         <div class="main" id="mainContent"></div>
-      </div>
-
-      <!-- ── PAGE: Richmond Hill Schedule Image ── -->
-      <div class="page" data-page="schedule-rh">
-        <div class="schedule-image-page">
-          <div class="schedule-image-header">
-            <h2>Richmond Hill — Camp Schedule 2026</h2>
-            <p>
-              Full overview of available camps by week for the Richmond Hill
-              location.
-            </p>
-          </div>
-          <div class="schedule-image-wrap">
-            <img
-              src="richmond-hill-schedule.png"
-              alt="Richmond Hill Summer Camp Schedule 2026"
-            />
-          </div>
-        </div>
-      </div>
-
-      <!-- ── PAGE: Elgin Mills Schedule Image ── -->
-      <div class="page" data-page="schedule-em">
-        <div class="schedule-image-page">
-          <div class="schedule-image-header">
-            <h2>Elgin Mills — Camp Schedule 2026</h2>
-            <p>
-              Full overview of available camps by week for the Elgin Mills
-              location.
-            </p>
-          </div>
-          <div class="schedule-image-wrap">
-            <img
-              src="elgin-mills-schedule.png"
-              alt="Elgin Mills Summer Camp Schedule 2026"
-            />
-          </div>
-        </div>
       </div>
 
       <footer>
